@@ -73,7 +73,8 @@ def generate_timetable(subjects, periods_per_subject, four_consec_subjects):
 # -----------------------------
 # Streamlit App
 # -----------------------------
-st.title("Weekly Timetable Generator")
+st.title("Intelligent Timetable Generator")
+st.write("Created by **Yogesh**")
 
 st.header("Step 1: Input Normal Subjects")
 num_subjects = st.number_input(
